@@ -66,7 +66,7 @@
     "react-server-dom-webpack": "^19.2.8",
     "tar-stream": "^3.2.0",
     "vite": "^8.1.5",
-    "ws": "^8.21.1",
+    "ws": "^8.23.0",
     "yaml": "^2.9.0"
   },
   "devDependencies": {
